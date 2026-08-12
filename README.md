@@ -1,3 +1,5 @@
+
+
 # Variational Graph Auto-Encoders
 
 - Paper link：https://arxiv.org/abs/1611.07308
@@ -20,7 +22,7 @@ python train.py
 
 ## Dataset
 
-In this example, I use two kinds of data source. One from DGL's bulit-in dataset (CoraGraphDataset, CiteseerGraphDataset and PubmedGraphDataset), another from website https://github.com/kimiyoung/planetoid.
+In this example, I use two kinds of data source. One from DGL's built-in dataset (CoraGraphDataset, CiteseerGraphDataset and PubmedGraphDataset), another from website https://github.com/kimiyoung/planetoid.
 
 You can specify a dataset as follows:
 
@@ -58,4 +60,3 @@ Use *area under the ROC curve* (AUC) and *average precision* (AP) scores for eac
 | Cora     | 91.4$\pm$ 0.01 | 92.6$\pm$0.01 |
 | Citeseer | 90.8$\pm$0.02  | 92.0$\pm$0.02 |
 | Pubmed   | 94.4$\pm$0.02  | 94.7$\pm$0.02 |
-
